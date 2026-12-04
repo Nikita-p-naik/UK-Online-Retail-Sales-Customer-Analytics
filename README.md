@@ -2,8 +2,6 @@
 
 A four-page Power BI dashboard on 525,461 transaction lines from a UK online retailer (1 Dec 2009 – 9 Dec 2010). It covers revenue trends, product and category performance, customer behaviour, and markets and trading patterns.
 
-![Executive Overview](screenshots/executive_overview.png)
-
 ## Business questions
 
 1. How is revenue trending, and when are the peak periods?
