@@ -3,9 +3,9 @@
 A four-page Power BI dashboard on 525,461 transaction lines from a UK online retailer (1 Dec 2009 – 9 Dec 2010). It covers revenue trends, product and category performance, customer behaviour, and markets and trading patterns.
 
 <img width="1000" height="553" alt="proj_5" src="https://github.com/user-attachments/assets/9b04f72f-2dd6-4759-9c36-20b25f6629be" />
-<img width="1131" height="792" alt="Screenshot 2026-12-04 143859" src="https://github.com/user-attachments/assets/24b21812-1a43-4561-b8a6-cf52dde2c662" />
-<img width="1133" height="786" alt="Screenshot 2026-12-04 143920" src="https://github.com/user-attachments/assets/9182c13c-2cd1-4162-bb97-2cf332eed09b" />
-<img width="1147" height="784" alt="Screenshot 2026-12-04 143933" src="https://github.com/user-attachments/assets/a52f3fc6-8b81-48ce-b236-17d61a3f9f94" />
+<img width="1256" height="783" alt="Screenshot 2026-12-06 173156" src="https://github.com/user-attachments/assets/6fe68adb-bfdb-459f-b535-da028421cb09" />
+<img width="1291" height="786" alt="Screenshot 2026-12-06 173211" src="https://github.com/user-attachments/assets/b743353c-cb1d-4c6e-a6bf-f87564de4c86" />
+<img width="1250" height="787" alt="Screenshot 2026-12-06 173229" src="https://github.com/user-attachments/assets/eff2880b-4971-40e1-9a09-a77f50166b52" />
 
 
 ## Business questions
